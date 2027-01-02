@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Daniel Kukulka's software engineering portfolio."
+    />
+    <title>Daniel Kukulka | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="assets/documents/resume.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section id="home">
+        <h1>Daniel Kukulka</h1>
+        <p class="subtitle">Aspiring Software Engineer</p>
+        <p>
+          I'm a Computer Science student at the University of Illinois Chicago
+          (UIC) with a strong interest in backend and systems engineering.
+        </p>
+        <a href="#projects" class="cta-button">View My Projects</a>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+          My interest in computer science began when I took AP Computer Science
+          Principles in high school. The process of breaking down complex
+          problems and creatively solving them through coding intrigued me and
+          inspired me to pursue a career in Software Engineering. I earned my
+          associate's degree in Computer Science at Wilbur Wright College and am
+          currently pursuing a bachelor's degree at the University of Illinois
+          Chicago, with an expected graduation of May 2028.
+        </p>
+
+        <p>
+          Throughout my academic journey, I have developed a foundation in
+          object-oriented programming and data structures using C++. Outside of
+          my coursework, I developed and deployed NutriTracker, a full-stack
+          nutrition tracking web application, and collaborated on a custom
+          quantum error correction decoder that earned my team a tie for first
+          place in Northrop Grumman's Quantum Error Correction track at the 2026
+          MidQWest Quantum Hackathon. These experiences have further
+          strengthened my interest in algorithm design, software architecture,
+          and backend and systems engineering.
+        </p>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <article class="project-card">
+          <h3>NutriTracker</h3>
+          <p class="project-subtitle">Full-Stack Web Application</p>
+
+          <p>
+            Developed and deployed a multi-user nutrition tracking web
+            application that enables users to manage daily food entries, monitor
+            macronutrient intake, establish personalized nutritional goals, and
+            review historical progress.
+          </p>
+
+          <h4>Technical Highlights</h4>
+          <ul>
+            <li>
+              Designed a modular Flask backend using the Application Factory
+              pattern, Blueprints, and separation of concerns.
+            </li>
+            <li>
+              Implemented a relational database schema using SQLAlchemy and
+              SQLite, supporting full CRUD functionality and database schema
+              migrations.
+            </li>
+            <li>
+              Implemented user authentication, password hashing, session
+              management, and record-level authorization.
+            </li>
+            <li>
+              Developed database-level nutritional aggregation and personalized
+              dashboards using dynamic server-side rendering with Jinja2.
+            </li>
+          </ul>
+
+          <h4>Technologies</h4>
+          <p>
+            Python, Flask, SQLAlchemy, SQLite, Jinja2, HTML, CSS, JavaScript,
+            Alembic, Gunicorn, Git, Render
+          </p>
+
+          <div class="project-links">
+            <a href="https://github.com/dkukulka3/NutriTracker">
+              View NutriTracker Source Code
+            </a>
+            <a href="https://nutritracker-esw5.onrender.com">
+              NutriTracker Live Demo
+            </a>
+          </div>
+
+          <p class="deployment-note">
+            Note: The live demo is hosted on Render's free tier and may take
+            approximately one minute to load.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <h3>Quantum Error Correction Decoder</h3>
+          <p class="project-subtitle">
+            2026 MidQWest Quantum Computing Hackathon – Tied for First Place
+          </p>
+          <p>
+            Collaborated in a three-person team to develop a custom quantum
+            error correction decoder for the Northrop Grumman track of the 2026
+            MidQWest Quantum Computing Hackathon. The project focused on
+            applying graph theory and optimization algorithms to decode quantum
+            errors and evaluate decoder performance against existing solutions.
+            Our team tied for first place within the track.
+          </p>
+
+          <h4>Technical Highlights</h4>
+          <ul>
+            <li>
+              Developed a custom graph-based quantum error correction decoder
+              that transforms quantum error detection events into weighted graph
+              optimization problems using minimum-weight perfect matching
+              (MWPM).
+            </li>
+            <li>
+              Implemented a vectorized Floyd–Warshall algorithm using NumPy to
+              precompute all-pairs shortest paths, reducing redundant graph
+              computations during repeated decoding operations.
+            </li>
+            <li>
+              Implemented an alternative decoding approach using Dijkstra's
+              shortest-path algorithm, priority queues, and adjacency-list graph
+              representations to calculate relevant shortest paths on demand.
+            </li>
+            <li>
+              Integrated a pure Python implementation of Edmonds' Blossom
+              algorithm for weighted graph matching, while utilizing NetworkX's
+              existing matching algorithm in the alternative decoder.
+            </li>
+            <li>
+              Integrated Stim and Sinter to simulate quantum error correction
+              circuits and benchmark decoder performance against PyMatching
+              using logical error rates.
+            </li>
+          </ul>
+
+          <h4>Technologies</h4>
+          <p>Python, NumPy, Stim, Sinter, PyMatching, NetworkX, Git, GitHub</p>
+
+          <div class="project-links">
+            <a href="https://github.com/itsKapish/midqwest404"
+              >View Quantum Error Correction Decoder Source Code</a
+            >
+          </div>
+        </article>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+
+        <p>
+          I'm currently seeking software engineering internships and welcome the
+          opportunity to connect with recruiters.
+        </p>
+
+        <ul>
+          <li>
+            Email:
+            <a href="mailto:dankukulka3@gmail.com"> dankukulka3@gmail.com </a>
+          </li>
+
+          <li>
+            <a href="https://www.linkedin.com/in/daniel-kukulka-14074a336/">
+              LinkedIn Profile
+            </a>
+          </li>
+
+          <li>
+            <a href="https://github.com/dkukulka3"> GitHub Profile </a>
+          </li>
+
+          <li>Location: Chicago, Illinois</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2027 Daniel Kukulka. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
